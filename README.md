@@ -10,7 +10,7 @@
 
 ## 2. Download the project (once)
 ```
-git clone https://github.com/ASTU-Smart-Healthcare/Healthcare-Management-System-with-AI-Triage.gitcd 
+git clone https://github.com/ASTU-Smart-Healthcare/Healthcare-Management-System-with-AI-Triage.git
 git switch develop
 ```
 
